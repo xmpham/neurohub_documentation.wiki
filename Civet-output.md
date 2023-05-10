@@ -3,7 +3,7 @@ We have just added 4,533 CIVET outputs for the participants with **session 3** s
 
 The data are available to access, visualize and process through [CBRAIN](https://cbrain.ca/) but also with the [LORIS DQT](https://ukbb.loris.ca/).
 
-##### i. Access the CIVET outputs in [CBRAIN](https://cbrain.ca/)
+### 1. Access the CIVET outputs in [CBRAIN](https://cbrain.ca/)
 
 CIVET outputs data are directly available to vizualize and process in CBRAIN under the project NeuroHub-UK-Biobank.
 
@@ -13,7 +13,7 @@ From the project page, select the NeuroHub-UK-Biobank, and go to Files. Then you
 
 <kbd>![image](https://user-images.githubusercontent.com/115739667/231554225-81880d16-5878-4754-8201-be4fa3e2e866.png)<kbd/>
 
-##### ii. Query CIVET outputs with [LORIS DQT](https://ukbb.loris.ca/)
+### 2. Query CIVET outputs with [LORIS DQT](https://ukbb.loris.ca/)
 
 You can directly query CIVET output of your interest with the LORIS DQT.
 The same way you query UK Biobank data, you can now query CIVET OUTPUT whether you are interested in ses2 or ses 3.
@@ -22,7 +22,7 @@ The CIVET OUTPUT is available under the following category:
 
 <kbd>![image](https://user-images.githubusercontent.com/115739667/231821883-81136447-174d-452e-ae40-cbb676af5991.png)</kbd>
 
-###### CIVET OUTPUT DQT PROCESS
+#### CIVET OUTPUT DQT PROCESS
 
 * Log in to the [LORIS DQT](https://ukbb.loris.ca/) and Create or Load an existing query
 
@@ -48,7 +48,7 @@ Click on _Run Query_ and select your preference as **Cross-sectional** or **Long
 
 * Export the Query
 
-Once the query is complete, you can export the results in a CSV table or to CBRAIN with the API (refer to [Example #3 Export Data to Neurohub.](2.4.Using-the-LORIS-Data-Query-Tool-(DQT)#example-3-export-data-to-neurohub)
+Once the query is complete, you can export the results in a CSV table or to CBRAIN with the API (refer to [Example #3 Export Data to Neurohub.](2.4.Using-the-LORIS-Data-Query-Tool-(DQT)#example-3-export-data-to-neurohub))
 
 <kbd>![image](https://user-images.githubusercontent.com/115739667/231837049-930c2b98-4b5c-4ab1-861a-801491032690.png)</kbd>
 
@@ -60,7 +60,7 @@ Once the query is complete, you can export the results in a CSV table or to CBRA
 
 <kbd>![image](https://user-images.githubusercontent.com/115739667/231844763-0d196b33-bcb2-4917-b70a-1bc691402b3c.png)</kbd>
 
-* You can visualize directly the CIVET OUTPUT on the browser by changing the view and select _Surface viewer_:
+* You can visualize directly the CIVET OUTPUT on the browser by changing the view and selecting _Surface viewer_:
 
 <kbd>![image](https://user-images.githubusercontent.com/115739667/231847622-99960eb3-4d07-4652-9b4b-bd799b6a1da6.png)</kbd>
 
